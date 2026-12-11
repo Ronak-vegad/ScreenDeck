@@ -1,0 +1,28 @@
+# Python virtual environments & bytecode
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Node dependencies & TypeScript build cache
+node_modules/
+ui/tsconfig.tsbuildinfo
+
+# Local Tailscale TLS certificates & private keys (never commit!)
+certs/
+*.crt
+*.key
+*.pem
+
+# Local machine reports & environment files
+phase0-report.json
+.env
+.env.*
+
+# Local startup script & extra markdown notes/prompts (keep root README.md)
+start_screendeck.ps1
+*.md
+!/README.md
+
+  
+
